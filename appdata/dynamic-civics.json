@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02-85d57e1a",
-  "updatedAt": "2026-12-02T10:00:12.520Z",
+  "version": "2026-12-03-408fed0a",
+  "updatedAt": "2026-12-03T10:00:15.821Z",
   "states": {
     "AL": {
       "capital": "Montgomery",
@@ -5971,18 +5971,16 @@
       "representatives": [
         {
           "district": "1st",
-          "name": "Kevin Hern",
-          "officialName": "Kevin Hern",
+          "name": "Mark Tedford",
+          "officialName": "Mark Tedford",
           "directoryName": "Tedford, Mark",
-          "bioguideId": "H001082",
+          "bioguideId": "T000493",
           "status": "active",
           "party": "R",
-          "officeRoom": "171 CHOB",
+          "officeRoom": "451 CHOB",
           "phone": "(202) 225-2211",
           "websiteUrl": "https://tedford.house.gov/",
-          "committees": [
-            "Ways and Means"
-          ],
+          "committees": [],
           "sourceUrl": "https://www.house.gov/representatives",
           "clerkSourceUrl": "https://clerk.house.gov/xml/lists/MemberData.xml"
         },
