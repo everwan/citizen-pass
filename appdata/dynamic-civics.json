@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04-408fed0a",
-  "updatedAt": "2026-12-04T10:00:16.322Z",
+  "version": "2026-12-05-ba39696f",
+  "updatedAt": "2026-12-05T10:00:12.538Z",
   "states": {
     "AL": {
       "capital": "Montgomery",
@@ -1019,19 +1019,16 @@
         },
         {
           "district": "34th",
-          "name": "Jimmy Gomez",
-          "officialName": "Jimmy Gomez",
-          "directoryName": "Gomez, Jimmy",
-          "bioguideId": "G000585",
-          "status": "active",
+          "name": null,
+          "officialName": null,
+          "directoryName": "Gomez, Jimmy- Vacancy",
+          "bioguideId": null,
+          "status": "vacant",
           "party": "D",
           "officeRoom": "506 CHOB",
           "phone": "(202) 225-6235",
           "websiteUrl": "https://gomez.house.gov/",
-          "committees": [
-            "Intelligence",
-            "Ways and Means"
-          ],
+          "committees": [],
           "sourceUrl": "https://www.house.gov/representatives",
           "clerkSourceUrl": "https://clerk.house.gov/xml/lists/MemberData.xml"
         },
@@ -5933,8 +5930,7 @@
           "phone": "(202) 225-5731",
           "websiteUrl": "https://joyce.house.gov/",
           "committees": [
-            "Appropriations",
-            "Homeland Security"
+            "Appropriations"
           ],
           "sourceUrl": "https://www.house.gov/representatives",
           "clerkSourceUrl": "https://clerk.house.gov/xml/lists/MemberData.xml"
@@ -5980,7 +5976,10 @@
           "officeRoom": "451 CHOB",
           "phone": "(202) 225-2211",
           "websiteUrl": "https://tedford.house.gov/",
-          "committees": [],
+          "committees": [
+            "Homeland Security",
+            "Small Business"
+          ],
           "sourceUrl": "https://www.house.gov/representatives",
           "clerkSourceUrl": "https://clerk.house.gov/xml/lists/MemberData.xml"
         },
