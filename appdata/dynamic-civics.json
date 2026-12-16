@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15-ba39696f",
-  "updatedAt": "2026-12-15T10:00:21.229Z",
+  "version": "2026-12-16-7e522ca6",
+  "updatedAt": "2026-12-16T10:00:19.810Z",
   "states": {
     "AL": {
       "capital": "Montgomery",
@@ -5683,7 +5683,7 @@
     "OH": {
       "capital": "Columbus",
       "senators": [
-        "Jon Husted",
+        "Sherrod Brown",
         "Bernie Moreno"
       ],
       "representatives": [
