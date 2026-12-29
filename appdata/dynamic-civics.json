@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-28-7e522ca6",
-  "updatedAt": "2026-12-28T10:00:16.691Z",
+  "version": "2026-12-29-2175311a",
+  "updatedAt": "2026-12-29T10:00:14.614Z",
   "states": {
     "AL": {
       "capital": "Montgomery",
@@ -1419,19 +1419,16 @@
         },
         {
           "district": "4th",
-          "name": "Lauren Boebert",
-          "officialName": "Lauren Boebert",
-          "directoryName": "Boebert, Lauren",
-          "bioguideId": "B000825",
-          "status": "active",
+          "name": null,
+          "officialName": null,
+          "directoryName": "Boebert, Lauren- Vacancy",
+          "bioguideId": null,
+          "status": "vacant",
           "party": "R",
           "officeRoom": "1713 LHOB",
           "phone": "(202) 225-4761",
           "websiteUrl": "https://boebert.house.gov/",
-          "committees": [
-            "Oversight and Government Reform",
-            "Natural Resources"
-          ],
+          "committees": [],
           "sourceUrl": "https://www.house.gov/representatives",
           "clerkSourceUrl": "https://clerk.house.gov/xml/lists/MemberData.xml"
         },
